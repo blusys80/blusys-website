@@ -1,0 +1,4 @@
+.editor-styles-wrapper{font-family:Hind,system-ui,sans-serif;font-size:18px;color:#101B33}
+.editor-styles-wrapper h2,.editor-styles-wrapper h3{font-family:Gabarito,system-ui,sans-serif}
+.editor-styles-wrapper .offers{display:grid;grid-template-columns:1fr 1fr;gap:1.5rem}
+.editor-styles-wrapper .offer{border-top:2px solid #101B33;padding-top:.5rem;margin:0}

@@ -1,0 +1,1 @@
+<li><?php the_post_thumbnail( 'medium_large', array( 'alt' => '' ) ); ?><h3><a href="<?php the_permalink(); ?>"><?php the_title(); ?></a></h3><p><?php echo esc_html( wp_trim_words( get_the_excerpt(), 28 ) ); ?></p></li>
